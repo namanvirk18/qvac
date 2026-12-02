@@ -2,18 +2,11 @@
 
 <a href="https://docs.qvac.tether.io"><img src="docs/branding/logo.avif" alt="QVAC" height="32" /></a>
 
-<h2>Local AI – SDK &amp; Model Provider</h2>
+<h2>Local AI - SDK &amp; Model Provider</h2>
 
 <h3>Run LLMs, speech, vision, image/video generation, and more on any device.</h3>
 
-<p><em>Build mobile and desktop apps, or serve local models to your favorite AI tools.</em></p>
-
 </div>
-
-<p align="center">
-  <a href="https://qvac.tether.io">Website</a> &nbsp;•&nbsp;
-  <a href="https://docs.qvac.tether.io">Docs</a>
-</p>
 
 <p align="center">
   <img src="https://img.shields.io/npm/v/%40qvac%2Fsdk?label=SDK&labelColor=4b5563&color=1f6feb&style=flat" alt="QVAC SDK version" />
